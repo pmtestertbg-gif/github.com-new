@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "module": "esnext",
+    "baseUrl": ".",
+    "paths": {
+      "expo": ["./fakes/expo.ts"],
+      "expo-audio": ["./fakes/expo-audio.ts"],
+      "expo-sqlite": ["./fakes/expo-sqlite.ts"],
+      "expo-file-system": ["./fakes/expo-file-system.ts"],
+      "expo-document-picker": ["./fakes/expo-document-picker.ts"],
+      "react-native": ["./fakes/react-native.ts"]
+    }
+  },
+  "include": ["."]
+}

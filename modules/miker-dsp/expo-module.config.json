@@ -1,0 +1,5 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": { "modules": ["MikerDspModule"] },
+  "android": { "modules": ["studio.miker.dsp.MikerDspModule"] }
+}
